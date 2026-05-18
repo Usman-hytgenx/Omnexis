@@ -1,0 +1,111 @@
+[
+  {
+    "id": "i1",
+    "containerId": "c1",
+    "containerNumber": "MSCU1234567",
+    "inspectorId": "inspector-1",
+    "inspectorName": "Jake Morrison",
+    "checklist": {
+      "exteriorWalls": "good",
+      "roof": "good",
+      "floor": "excellent",
+      "doors": "excellent",
+      "locking": "excellent",
+      "structural": "good",
+      "rust": "minor",
+      "cleanliness": "clean",
+      "ventilation": "good",
+      "overall": "good"
+    },
+    "conditionNotes": "Minor surface rust on lower exterior panels. No structural issues. All seals intact. Floor boards in excellent condition.",
+    "photos": [],
+    "status": "approved",
+    "adminNotes": "Approved for listing.",
+    "submittedAt": "2026-05-01T09:00:00Z",
+    "reviewedAt": "2026-05-01T11:00:00Z",
+    "createdAt": "2026-05-01T08:00:00Z",
+    "updatedAt": "2026-05-01T11:00:00Z"
+  },
+  {
+    "id": "i2",
+    "containerId": "c3",
+    "containerNumber": "GESU5550001",
+    "inspectorId": "inspector-2",
+    "inspectorName": "Sarah Nguyen",
+    "checklist": {
+      "exteriorWalls": "fair",
+      "roof": "good",
+      "floor": "fair",
+      "doors": "good",
+      "locking": "good",
+      "structural": "good",
+      "rust": "moderate",
+      "cleanliness": "needs_cleaning",
+      "ventilation": "fair",
+      "overall": "fair"
+    },
+    "conditionNotes": "Moderate rust on exterior panels. Floor shows wear but is structurally sound. Doors operational but hinges need lubrication.",
+    "photos": [],
+    "status": "submitted",
+    "adminNotes": "",
+    "submittedAt": "2026-05-10T10:00:00Z",
+    "createdAt": "2026-05-10T09:00:00Z",
+    "updatedAt": "2026-05-10T10:00:00Z"
+  },
+  {
+    "containerId": "c1779129057697",
+    "containerNumber": "123",
+    "inspectorId": "inspector-1",
+    "inspectorName": "Jake Morrison",
+    "checklist": {
+      "exteriorWalls": "fair",
+      "roof": "good",
+      "floor": "good",
+      "doors": "good",
+      "locking": "functional",
+      "structural": "minor_issues",
+      "rust": "minor",
+      "cleanliness": "needs_cleaning",
+      "ventilation": "good",
+      "overall": "good"
+    },
+    "conditionNotes": "ok",
+    "photos": [
+      "/uploads/1779129314037-yekuptlsdwb-images.jfif",
+      "/uploads/1779129314038-z9mulmww8p-Container1.jfif"
+    ],
+    "status": "approved",
+    "submittedAt": "2026-05-18T18:35:14.046Z",
+    "id": "i1779129314067",
+    "adminNotes": "Ok looking good. ",
+    "createdAt": "2026-05-18T18:35:14.066Z",
+    "updatedAt": "2026-05-18T18:39:36.572Z",
+    "reviewedAt": "2026-05-18T18:39:36.553Z"
+  },
+  {
+    "containerId": "c1779138956376",
+    "containerNumber": "MSCU7890123",
+    "inspectorId": "inspector-1",
+    "inspectorName": "Jake Morrison",
+    "checklist": {
+      "exteriorWalls": "good",
+      "roof": "good",
+      "floor": "good",
+      "doors": "good",
+      "locking": "functional",
+      "structural": "sound",
+      "rust": "none",
+      "cleanliness": "clean",
+      "ventilation": "good",
+      "overall": "good"
+    },
+    "conditionNotes": "",
+    "photos": [],
+    "status": "submitted",
+    "submittedAt": "2026-05-18T21:17:02.430Z",
+    "id": "i1779139022450",
+    "adminNotes": "",
+    "createdAt": "2026-05-18T21:17:02.450Z",
+    "updatedAt": "2026-05-18T21:17:02.450Z"
+  }
+]

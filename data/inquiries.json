@@ -1,0 +1,44 @@
+[
+  {
+    "id": "inq1",
+    "containerId": "c1",
+    "containerNumber": "MSCU1234567",
+    "containerLocation": "Los Angeles, CA",
+    "customerName": "John Smith",
+    "customerEmail": "john@example.com",
+    "customerPhone": "+1-555-0101",
+    "message": "I am interested in this container for a storage project. Can you provide more details on delivery options?",
+    "status": "contacted",
+    "adminNotes": "Called customer on May 15. Sent delivery quote.",
+    "createdAt": "2026-05-13T14:00:00Z",
+    "updatedAt": "2026-05-15T10:00:00Z"
+  },
+  {
+    "id": "inq2",
+    "containerId": "c5",
+    "containerNumber": "HLXU9988776",
+    "containerLocation": "Chicago, IL",
+    "customerName": "Maria Garcia",
+    "customerEmail": "maria@buildco.com",
+    "customerPhone": "+1-555-0202",
+    "message": "Looking for a 40ft container for a construction site office conversion. Is this available for modification?",
+    "status": "quoted",
+    "adminNotes": "Sent formal quote on May 16. Awaiting response.",
+    "createdAt": "2026-05-14T09:00:00Z",
+    "updatedAt": "2026-05-16T15:00:00Z"
+  },
+  {
+    "containerId": "c5",
+    "containerNumber": "HLXU9988776",
+    "containerLocation": "Chicago, IL",
+    "customerName": "Usman",
+    "customerEmail": "usman@gmail.com",
+    "customerPhone": "123123",
+    "message": "need this container. ",
+    "id": "inq1779128086141",
+    "status": "contacted",
+    "adminNotes": "you can get this",
+    "createdAt": "2026-05-18T18:14:46.141Z",
+    "updatedAt": "2026-05-18T18:30:10.025Z"
+  }
+]
